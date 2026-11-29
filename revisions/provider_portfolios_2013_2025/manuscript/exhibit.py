@@ -19,8 +19,8 @@ audit=pd.read_csv(root/"data/document_audit.csv")
 early=pd.read_csv(root/"data/historical_public_evidence.csv")
 units=early.project.nunique()
 rows=[
-["Reporting archive","616 financing records","Dated recipient class and gross support","Net exposure, subsidy and disbursement unobserved"],
-["Document review",f"{len(audit)} selected records","Exact agency amount confirmed for Talas de Maciel I","Five records have partial evidence; no population error rate"],
+["Reporting archive","616 records; 614 income-classified","Gross recorded support; income shares use classified dollars","Two regional records ($237.5m) lack a class; net exposure and disbursement unobserved"],
+["Document review",f"{len(audit)} selected records","Exact agency amount confirmed for Talas de Maciel I","Five partially confirmed; omitting them leaves a 14.84-point gain. Population error rate unknown"],
 ["OCI to LSEG","610 common-agency records",f"Project {match('OCI ortak kurum','Proje eşleşti')}; agency {match('OCI ortak kurum','Kurum da eşleşti')}; also within 30 days {match('OCI ortak kurum','Kurum ve ±30 gün')}","Project or agency match does not confirm the exposure"],
 ["LSEG to OCI","86 identifiable deals",f"Project and agency {match('LSEG ortak kurum ve teknoloji','Kurum da eşleşti')}; also within 30 days {match('LSEG ortak kurum ve teknoloji','Kurum ve ±30 gün')}","Project cost and agency commitment have different units"],
 ["Historical documents","2,171 electricity deals screened",f"{units} projects with a documented agency role and amount","Incomplete coverage precludes annual income shares"]]
