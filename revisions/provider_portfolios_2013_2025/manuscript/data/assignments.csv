@@ -1,0 +1,621 @@
+row,FY,institutionGroup,archive_usd,FY2013,FY2023,oci_fy,at_date,mechanism,sector
+13,2025,Japan,152000000,H,H,H,H,Loan,Wind
+19,2025,Saudi Arabia,0,LM,LM,LM,LM,Loan,Wind
+66,2025,France,18790000,H,H,H,H,Loan,Mixed or unclear - Clean
+99,2025,Canada,71530758,H,H,H,H,Loan,Solar
+173,2025,Canada,95450000,H,H,H,H,Loan,Mixed or unclear - Clean
+261,2025,Germany,16913550,UM,UM,UM,UM,Guarantee,Wind
+262,2025,Germany,16913550,UM,UM,UM,UM,Guarantee,Wind
+274,2025,Japan,382000000,LM,LM,LM,LM,Loan,Solar
+275,2025,Japan,253000000,LM,LM,LM,LM,Loan,Solar
+356,2025,Germany,225514000,LM,UM,UM,UM,Guarantee,Solar
+357,2025,Germany,56378500,UM,UM,UM,UM,Guarantee,Solar
+445,2025,Japan,101200000,LM,LM,LM,LM,Loan,Biofuels
+451,2025,Canada,71530758,H,H,H,H,Loan,Solar
+456,2025,Japan,240590248,LM,LM,LM,LM,Loan,Biofuels
+457,2025,Canada,214592275,H,H,H,H,Loan,Mixed or unclear - Clean
+461,2025,France,29160000,H,H,H,H,Loan,Solar
+522,2025,Germany,112757000,UM,UM,UM,UM,Guarantee,Wind
+525,2025,Germany,56378500,UM,UM,UM,UM,Guarantee,Biomass
+526,2025,Canada,53648069,H,H,H,H,Loan,Solar
+563,2025,Canada,3576538,H,H,H,H,Loan,Wind
+567,2025,Canada,35765379,H,H,H,H,Loan,Mixed or unclear - Clean
+650,2025,Italy,161000000,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+705,2025,Canada,200000000,H,H,H,H,Loan,Solar
+711,2025,Germany,225514000,H,H,H,H,Guarantee,Wind
+712,2025,Germany,225514000,H,H,H,H,Guarantee,Wind
+713,2025,Germany,56378500,UM,UM,UM,UM,Guarantee,Wind
+714,2025,Germany,16913550,UM,UM,UM,UM,Guarantee,Wind
+715,2025,Germany,16913550,UM,UM,UM,UM,Guarantee,Wind
+716,2025,Germany,56103450,UM,UM,UM,UM,Guarantee,Wind
+810,2025,Japan,138000000,LM,LM,UM,UM,Loan,Geothermal
+811,2025,Japan,27880000,LM,LM,UM,UM,Loan,Geothermal
+834,2025,United Kingdom,228182133,H,H,H,H,Guarantee,Wind
+847,2025,France,830720660,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+944,2025,China,1600500000,LM,LM,LM,LM,Loan,Hydro - Large
+954,2025,Canada,14270000,H,H,H,H,Loan,Mixed or unclear - Clean
+955,2025,Canada,860000,H,H,H,H,Loan,Mixed or unclear - Clean
+956,2025,Canada,830000,H,H,H,H,Loan,Mixed or unclear - Clean
+1136,2025,Australia,110963061,H,H,H,H,Loan,Wind
+1150,2024,Korea,93,H,H,H,H,Loan,Wind
+1211,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Wind
+1219,2025,Australia,71800000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+1220,2024,China,71800000,UM,UM,UM,UM,Loan,Solar
+1221,2024,Korea,71800000,UM,UM,UM,UM,Loan,Solar
+1361,2024,France,12166000,UM,UM,UM,UM,Loan,Solar
+1384,2024,Italy,300000000,UM,UM,UM,UM,Guarantee,Solar
+1501,2024,Germany,215200000,UM,UM,UM,UM,Guarantee,Wind
+1502,2024,Germany,53800000,UM,UM,UM,UM,Guarantee,Wind
+1503,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Solar
+1504,2024,Korea,150000000,H,H,H,H,Loan,Solar
+1541,2024,United States,45000,LM,LM,LM,LM,Guarantee,Solar
+1572,2024,United States,1500000000,UM,LM,LM,LM,Loan,Solar
+1640,2024,Canada,146000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+1703,2024,Germany,107600000,UM,UM,UM,UM,Guarantee,Wind
+1705,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Wind
+1794,2024,Canada,8760000,H,H,H,H,Loan,Mixed or unclear - Clean
+1820,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Solar
+1829,2024,Canada,73000000,H,H,H,H,Loan,Solar
+1859,2024,Canada,146000000,H,H,H,H,Loan,Wind
+1867,2024,Japan,23420000,H,H,H,H,Loan,Geothermal
+1872,2024,Canada,73000000,H,H,H,H,Loan,Wind
+1884,2024,China,49220000,L,L,L,L,Loan,Solar
+1894,2024,Japan,23420000,H,H,H,H,Loan,Geothermal
+1904,2024,Canada,73000000,H,H,H,H,Loan,Solar
+1910,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Solar
+1913,2024,Japan,47194048,H,H,H,H,Insurance,Geothermal
+1968,2024,United Kingdom,771298479,H,H,H,H,Guarantee,Wind
+1969,2024,United Kingdom,378436727,H,H,H,H,Guarantee,Wind
+1970,2024,United Kingdom,289934682,H,H,H,H,Guarantee,Wind
+1973,2024,United Kingdom,116466614,UM,UM,UM,UM,Guarantee,Solar
+1974,2024,United Kingdom,39401560,H,H,H,H,Loan,Solar
+1977,2024,United Kingdom,14925618,H,H,H,H,Guarantee,Solar
+2073,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Solar
+2106,2023,Japan,64080000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+2118,2024,Canada,74000000,H,H,H,H,Loan,Mixed or unclear - Clean
+2156,2024,Germany,215200000,UM,H,H,H,Guarantee,Wind
+2165,2024,Korea,43000000,UM,UM,UM,UM,Loan,Solar
+2173,2023,Korea,43000000,UM,UM,UM,UM,Loan,Solar
+2189,2024,Canada,37000000,H,H,H,H,Loan,Solar
+2208,2024,Canada,25000000,H,H,H,H,Loan,Solar
+2218,2024,Canada,74000000,H,H,H,H,Loan,Mixed or unclear - Clean
+2244,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Wind
+2246,2024,Germany,16140000,UM,UM,UM,UM,Guarantee,Wind
+2381,2023,Canada,225600000,H,H,H,H,Loan,Solar
+2399,2023,Canada,37600000,H,H,H,H,Loan,Solar
+2419,2023,Korea,161000000,H,H,H,H,Loan,Solar
+2547,2023,Germany,108225108,H,H,H,H,Loan,Biomass
+2705,2023,United Kingdom,472636816,H,H,H,H,Guarantee,Wind
+2725,2023,Germany,54112554,UM,UM,UM,UM,Loan,Wind
+2728,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+2745,2023,Japan,6000000,LM,LM,LM,LM,Loan,Biomass
+2750,2023,Germany,285800000,H,H,H,H,Equity,Solar
+2886,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+2928,2023,Canada,740800000,H,H,H,H,Guarantee,Wind
+2930,2023,Japan,226820000,H,H,H,H,Loan,Wind
+2958,2023,Japan,864047939,H,H,H,H,Insurance,Wind
+2978,2023,Canada,372000000,H,H,H,H,Loan,Wind
+2991,2023,Canada,36950000,H,H,H,H,Loan,Solar
+2993,2023,United Kingdom,590796,LM,LM,LM,LM,Guarantee,Solar
+3099,2023,Canada,35200000,H,H,H,H,Loan,Mixed or unclear - Clean
+3204,2023,Canada,151400000,H,H,H,H,Loan,Mixed or unclear - Clean
+3234,2023,Canada,75200000,H,H,H,H,Loan,Solar
+3258,2023,Germany,216450216,H,H,H,H,Loan,Wind
+3259,2023,Germany,216450216,UM,LM,LM,LM,Loan,Hydro - Large
+3262,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+3338,2023,Canada,18850000,H,H,H,H,Loan,Solar
+3370,2023,United States,907000000,UM,LM,LM,LM,Loan,Solar
+3442,2023,Canada,74500000,H,H,H,H,Loan,Solar
+3446,2023,Japan,14970000,L,LM,LM,LM,Loan,Solar
+3468,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+3469,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+3526,2023,Canada,66871000,H,H,H,H,Loan,Wind
+3546,2023,Canada,37350000,H,H,H,H,Loan,Mixed or unclear - Clean
+3574,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+3581,2024,Canada,146000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+3592,2023,Japan,1207930000,H,H,H,H,Loan,Wind
+3650,2023,Canada,250000000,H,H,H,H,Loan,Mixed or unclear - Clean
+3653,2023,China,22730000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+3654,2023,Japan,22730000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+3656,2023,Japan,1205020000,H,H,H,H,Loan,Wind
+3658,2023,Canada,55725000,H,H,H,H,Loan,Mixed or unclear - Clean
+3676,2023,Germany,54112554,H,H,H,H,Loan,Wind
+3678,2023,Germany,16233766,H,H,H,H,Loan,Wind
+3679,2023,Germany,16233766,H,H,H,H,Loan,Wind
+3680,2023,Germany,16233766,UM,UM,UM,UM,Loan,Wind
+3684,2023,Canada,650000000,H,H,H,H,Loan,Wind
+3692,2023,Canada,36950000,H,H,H,H,Loan,Solar
+3693,2023,China,31250000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+3719,2022,Japan,68900000,LM,LM,LM,LM,Loan,Solar
+3747,2022,Japan,19900000,LM,LM,LM,LM,Loan,Biomass
+3759,2023,China,1700000000,LM,LM,LM,LM,Loan,Hydro - Large
+3761,2023,China,202730000,UM,UM,UM,UM,Loan,Hydro - Large
+3803,2022,Japan,240000000,LM,LM,LM,LM,Loan,Wind
+3804,2022,Japan,163000000,LM,LM,LM,LM,Guarantee,Wind
+3818,2023,Canada,10000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+3824,2023,Germany,16233766,UM,UM,UM,UM,Loan,Solar
+3828,2023,Canada,95840000,H,H,H,H,Loan,Solar
+3829,2023,Canada,68330000,H,H,H,H,Loan,Solar
+3833,2023,Korea,13333333,LM,LM,LM,LM,Loan,Hydro - Small
+3839,2023,Canada,36800000,H,H,H,H,Loan,Wind
+3928,2023,Canada,25000000,H,H,H,H,Guarantee,Solar
+3985,2023,China,240000000,L,L,L,L,Loan,Hydro - Large
+3986,2023,China,220000000,H,H,H,H,Loan,Solar
+3987,2023,China,212000000,L,L,L,L,Loan,Hydro - Large
+3993,2023,Germany,54112554,H,H,H,H,Loan,Biomass
+3996,2023,China,50000000,L,L,L,L,Loan,Solar
+4004,2023,Canada,3680000,H,H,H,H,Guarantee,Biofuels
+4005,2023,Korea,2500000,UM,H,H,H,Equity,Solar
+4011,2023,China,0,H,H,H,H,Loan,Solar
+4026,2022,Canada,38431975,H,H,H,H,Loan,Solar
+4028,2022,Canada,2229055,H,H,H,H,Loan,Solar
+4032,2022,Canada,176787,H,H,H,H,Loan,Solar
+4100,2022,Canada,80707148,H,H,H,H,Loan,Solar
+4101,2022,Canada,80707148,H,H,H,H,Loan,Solar
+4106,2022,Canada,5321000,H,H,H,H,Loan,Solar
+4114,2022,Canada,76863951,UM,UM,UM,UM,Loan,Hydro - Large
+4133,2022,Japan,30000000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+4159,2022,Canada,153727902,H,H,H,H,Loan,Solar
+4237,2022,Japan,200000000,LM,LM,LM,LM,Guarantee,Wind
+4305,2022,Japan,281000000,LM,LM,LM,LM,Loan,Wind
+4352,2022,Canada,67310000,H,H,H,H,Loan,Solar
+4353,2022,Canada,31640000,H,H,H,H,Loan,Solar
+4355,2022,Canada,7230000,H,H,H,H,Loan,Solar
+4387,2022,Japan,210000000,LM,LM,LM,LM,Loan,Wind
+4411,2022,Germany,37800000,H,H,H,H,Loan,Solar
+4481,2022,Korea,100000000,L,LM,LM,LM,Loan,Hydro - Large
+4482,2022,Germany,57700000,H,H,H,H,Loan,Biomass
+4527,2022,United States,52000000,LM,LM,LM,LM,Guarantee,Solar
+4563,2022,Canada,384320,H,H,H,H,Guarantee,Solar
+4629,2022,Canada,41944658,H,H,H,H,Loan,Wind
+4647,2022,Canada,768640,H,H,H,H,Guarantee,Wind and Solar
+4658,2022,Canada,57647963,UM,H,H,H,Loan,Solar
+4675,2022,Canada,230591852,UM,H,H,H,Loan,Wind
+4690,2022,Germany,17310000,UM,UM,UM,UM,Loan,Wind
+4753,2022,Canada,384320,H,H,H,H,Guarantee,Mixed or unclear - Clean
+4760,2022,Canada,38431975,H,H,H,H,Loan,Solar
+4772,2022,Canada,384320,H,H,H,H,Guarantee,Wind
+4778,2022,Canada,384320,H,H,H,H,Guarantee,Wind
+4786,2022,Japan,132354000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+4802,2022,Germany,8655000,UM,UM,UM,UM,Loan,Biomass
+4803,2023,Australia,2324037,H,H,H,H,Loan,Biomass
+4816,2022,France,68185000,LM,LM,LM,LM,Loan,Solar
+4825,2022,Germany,800000000,H,H,H,H,Loan,Hydrogen - Clean
+4867,2021,United Kingdom,1547368,L,L,L,L,Guarantee,Geothermal
+4873,2021,United Kingdom,773684,L,L,L,L,Guarantee,Geothermal
+4899,2022,Germany,0,H,H,H,H,Equity,Wind
+4900,2022,United States,1300000000,UM,LM,LM,LM,Loan,Solar
+4918,2022,Canada,384320,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+5226,2021,Japan,8000000,LM,LM,LM,LM,Loan,Solar
+5233,2022,Germany,1790000,H,H,H,H,Loan,Wind
+5244,2021,Japan,29000000,LM,LM,LM,LM,Loan,Solar
+5276,2022,Canada,77770000,H,H,H,H,Loan,Wind and Solar
+5329,2021,United Kingdom,137984600,UM,UM,UM,UM,Guarantee,Solar
+5373,2021,Japan,120000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+5396,2021,Germany,115400000,H,H,H,H,Guarantee,Wind
+5397,2021,Germany,57700000,H,H,H,H,Guarantee,Wind
+5400,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+5401,2021,Germany,17310000,H,H,H,H,Guarantee,Wind
+5441,2022,Canada,66871637,H,H,H,H,Loan,Solar
+5455,2022,Canada,38431975,H,H,H,H,Loan,Solar
+5484,2022,Canada,384320,LM,LM,LM,LM,Guarantee,Solar
+5527,2021,Canada,55950000,H,H,H,H,Loan,Wind
+5528,2021,Canada,13490000,H,H,H,H,Loan,Wind and Solar
+5641,2021,Canada,746000,H,H,H,H,Guarantee,Wind
+5672,2021,Canada,81570000,H,H,H,H,Loan,Wind
+5673,2021,Japan,36133000,H,H,H,H,Loan,Solar
+5709,2021,China,74310000,H,H,H,H,Loan,Wind
+5727,2021,China,1350000,H,H,H,H,Loan,Wind
+5823,2021,Canada,373000,LM,LM,LM,LM,Guarantee,Biofuels
+5931,2021,Korea,101210000,H,H,H,H,Loan,Wind
+6112,2021,Canada,45760000,H,H,H,H,Loan,Wind and Solar
+6114,2021,Canada,45000000,H,H,H,H,Loan,Wind and Solar
+6235,2021,Canada,35070000,H,H,H,H,Loan,Solar
+6315,2021,Canada,74600000,H,H,H,H,Loan,Hydro - Large
+6316,2021,Canada,37300000,H,H,H,H,Loan,Hydro - Large
+6317,2021,Canada,37031860,H,H,H,H,Loan,Solar
+6318,2021,Canada,13386400,H,H,H,H,Loan,Solar
+6376,2021,Canada,93330000,H,H,H,H,Loan,Solar
+6388,2020,United Kingdom,75903120,L,L,L,L,Guarantee,Solar
+6479,2021,Canada,746000,H,H,H,H,Guarantee,Wind and Solar
+6523,2021,Canada,38278180,H,H,H,H,Loan,Solar
+6544,2021,Canada,18650000,H,H,H,H,Loan,Solar
+6555,2021,Canada,74600000,H,H,H,H,Loan,Solar
+6556,2021,Canada,55950000,H,H,H,H,Loan,Solar
+6557,2021,Canada,55950000,H,H,H,H,Loan,Solar
+6652,2021,Canada,45000000,H,H,H,H,Loan,Wind and Solar
+6666,2021,Canada,74600000,H,H,H,H,Loan,Wind and Solar
+6725,2021,Canada,54640000,LM,LM,LM,LM,Loan,Solar
+6729,2021,Canada,373000,H,H,H,H,Guarantee,Mixed or unclear - Clean
+6734,2021,Canada,72720000,H,H,H,H,Loan,Wind
+6736,2022,Australia,14379660,UM,UM,H,H,Loan,Solar
+6741,2021,Australia,3340000,H,H,H,H,Loan,Biomass
+6742,2022,Australia,2790000,H,H,H,H,Loan,Biomass
+7019,2020,Australia,32150000,LM,LM,LM,LM,Loan,Wind
+7096,2021,Mexico,110000000,LM,UM,UM,UM,Loan,Solar
+7117,2021,China,244000000,H,H,H,H,Guarantee,Wind
+7297,2020,Japan,102000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+7340,2020,Japan,78000000,H,H,H,H,Loan,Solar
+7472,2019,United Kingdom,278000000,H,H,H,H,Guarantee,Wind
+7503,2021,Canada,101210000,H,H,H,H,Loan,Wind
+7602,2021,China,195000000,LM,LM,LM,LM,Guarantee,Biomass
+7605,2021,Germany,57700000,LM,LM,LM,LM,Guarantee,Wind
+7606,2021,Germany,17310000,L,L,L,L,Guarantee,Solar
+7613,2021,Germany,17310000,LM,LM,LM,LM,Guarantee,Wind
+7623,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7633,2021,Germany,17310000,LM,LM,LM,LM,Guarantee,Wind
+7642,2021,Germany,115400000,H,H,H,H,Guarantee,Wind
+7643,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7644,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7645,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Biomass
+7646,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7652,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Biomass
+7656,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7698,2021,Germany,17310000,UM,UM,UM,UM,Guarantee,Wind
+7706,2021,United States,8700000,LM,UM,UM,UM,Guarantee,Solar
+7707,2021,France,3115800,LM,LM,LM,LM,Loan,Biomass
+7708,2020,United Kingdom,2219600,H,H,H,H,Loan,Wind
+7742,2020,Canada,155380000,H,H,H,H,Loan,Wind
+7781,2020,China,1720000000,L,L,L,L,Loan,Hydro - Large
+7801,2020,Canada,393215,H,H,H,H,Guarantee,Mixed or unclear - Clean
+7805,2020,Canada,156782000,H,H,H,H,Loan,Wind
+7907,2020,Canada,82770000,H,H,H,H,Loan,Solar
+7969,2020,France,523030000,H,H,H,H,Loan,Wind
+8127,2020,Japan,270000000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+8245,2020,Canada,376150,H,H,H,H,Guarantee,Biomass
+8250,2020,Canada,76270000,H,H,H,H,Loan,Solar
+8255,2020,Canada,375280,H,H,H,H,Guarantee,Biofuels
+8273,2020,Canada,18641000,H,H,H,H,Loan,Solar
+8274,2020,Canada,18641000,H,H,H,H,Loan,Solar
+8431,2020,Germany,17885100,UM,UM,UM,UM,Guarantee,Wind
+8432,2020,Germany,17885100,UM,UM,UM,UM,Guarantee,Wind
+8455,2020,Canada,763230,H,H,H,H,Guarantee,Wind and Solar
+8568,2020,Germany,59182400,UM,UM,UM,UM,Guarantee,Wind
+8569,2020,Germany,59182400,L,L,L,L,Guarantee,Solar
+8570,2020,Germany,17754700,UM,UM,UM,UM,Guarantee,Wind
+8650,2020,Japan,165000000,H,H,H,H,Loan,Solar
+8677,2019,Germany,95000000,UM,UM,UM,UM,Guarantee,Wind
+8724,2020,Canada,56430000,H,H,H,H,Loan,Solar
+8748,2020,Germany,56140900,UM,UM,UM,UM,Guarantee,Wind
+8758,2021,Australia,9112000,LM,LM,LM,LM,Loan,Wind
+8759,2021,Australia,9112000,LM,LM,LM,LM,Loan,Wind
+8919,2020,Germany,222025000,H,H,H,H,Guarantee,Wind
+8920,2020,Germany,55506200,UM,UM,UM,UM,Guarantee,Wind
+8923,2020,Germany,16651800,UM,UM,UM,UM,Guarantee,Wind
+8924,2020,Germany,16651800,UM,UM,UM,UM,Guarantee,Wind
+8936,2020,Canada,72409000,LM,LM,LM,LM,Loan,Solar
+8947,2020,Canada,363260,H,H,H,H,Guarantee,Mixed or unclear - Clean
+8955,2020,Canada,361735,H,H,H,H,Guarantee,Solar
+8957,2020,Canada,53481750,H,H,H,H,Loan,Solar
+8961,2020,Canada,356545,H,H,H,H,Guarantee,Biofuels
+8988,2020,Canada,10644900,H,H,H,H,Loan,Wind
+9037,2020,Germany,16346100,UM,UM,UM,UM,Guarantee,Wind
+9038,2020,Germany,16346100,UM,UM,UM,UM,Guarantee,Wind
+9176,2020,United Kingdom,85432,H,H,H,H,Guarantee,Biomass
+9220,2020,Germany,54997700,UM,UM,UM,UM,Guarantee,Wind
+9224,2020,Germany,16499300,L,L,L,L,Guarantee,Hydro - Large
+9246,2019,Japan,5503350,UM,UM,UM,UM,Loan,Solar
+9250,2020,United States,91500000,LM,LM,LM,LM,Guarantee,Solar
+9259,2020,Canada,70693000,H,H,H,H,Loan,Wind
+9264,2020,Canada,41920000,H,H,H,H,Loan,Solar
+9275,2020,Canada,348134,UM,UM,UM,UM,Guarantee,Solar
+9326,2020,Canada,36520300,H,H,H,H,Loan,Solar
+9367,2020,France,22800000,L,LM,L,L,Loan,Solar
+9371,2020,Germany,16534100,UM,UM,UM,UM,Guarantee,Wind
+9372,2020,Germany,16534100,UM,UM,UM,UM,Guarantee,Wind
+9402,2019,Japan,332908000,H,H,H,H,Guarantee,Wind
+9416,2019,United Kingdom,232450000,H,H,H,H,Guarantee,Wind
+9541,2019,India,35800000,UM,UM,UM,UM,Loan,Solar
+9565,2020,China,287810000,LM,LM,LM,LM,Loan,Hydro - Large
+9571,2020,Canada,766070,H,H,H,H,Guarantee,Biomass
+9593,2019,United Kingdom,62488700,H,H,H,H,Guarantee,Solar
+9621,2020,China,214000000,L,L,L,L,Loan,Hydro - Large
+9626,2020,China,70000000,LM,LM,LM,LM,Loan,Solar
+9629,2020,Germany,56073600,UM,UM,UM,UM,Guarantee,Wind
+9630,2020,Germany,56073600,LM,UM,UM,UM,Guarantee,Wind
+9636,2020,Germany,16822100,UM,UM,UM,UM,Guarantee,Wind
+9733,2019,Japan,48947100,LM,LM,LM,LM,Guarantee,Wind
+9734,2019,Japan,48330000,LM,LM,LM,LM,Loan,Wind
+9787,2019,Canada,380142,H,H,H,H,Guarantee,Biofuels
+9812,2019,Canada,759180,H,H,H,H,Loan,Wind
+9834,2019,India,5000000,L,L,L,L,Loan,Solar
+9916,2019,India,20220000,L,L,L,L,Loan,Solar
+9925,2019,Canada,75283000,H,H,H,H,Loan,Wind and Solar
+9934,2019,Germany,16523800,UM,UM,H,UM,Guarantee,Wind
+10056,2019,Korea,232450000,H,H,H,H,Guarantee,Wind
+10125,2019,Italy,412653,UM,UM,UM,UM,Guarantee,Solar
+10159,2019,Korea,300000000,H,H,H,H,Guarantee,Wind
+10165,2019,United Kingdom,294898000,H,H,H,H,Guarantee,Wind
+10170,2019,Canada,60840000,H,H,H,H,Loan,Solar
+10172,2020,South Africa,27500000,L,L,L,L,Loan,Mixed or unclear - Clean
+10194,2019,Canada,381911,H,H,H,H,Guarantee,Biomass
+10374,2019,Canada,3781570,H,H,H,H,Guarantee,"Batteries,Fuel Cells + Hydrogen"
+10385,2019,Germany,16477700,UM,UM,UM,UM,Guarantee,Wind
+10403,2019,Japan,100000000,H,H,H,H,Loan,Solar
+10404,2019,Japan,54000000,LM,LM,LM,LM,Loan,Solar
+10428,2019,Korea,100000000,L,LM,L,L,Loan,Hydro - Large
+10475,2019,Germany,16694100,UM,UM,UM,UM,Guarantee,Wind
+10479,2019,Germany,130000000,UM,UM,H,UM,Guarantee,Wind
+10516,2019,Canada,38277300,H,H,H,H,Loan,Hydro - Large
+10524,2019,Italy,13300000,LM,LM,LM,LM,Guarantee,Geothermal
+10555,2019,Japan,24000000,UM,UM,H,UM,Guarantee,Wind
+10561,2019,Germany,17049600,UM,UM,UM,UM,Guarantee,Wind
+10564,2020,Australia,3506400,H,H,H,H,Loan,Biomass
+10568,2020,Australia,378691,H,H,H,H,Loan,Wind
+10609,2019,Italy,11385600,H,H,H,H,Equity,Wind
+10612,2019,Japan,100000000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+10646,2019,Canada,372839,H,H,H,H,Guarantee,Biomass
+10651,2019,Canada,372663,UM,UM,UM,UM,Guarantee,Solar
+10663,2019,Canada,78180000,H,H,H,H,Loan,Wind
+10689,2019,France,45019000,UM,UM,UM,UM,Equity,Efficiency - Clean
+10715,2019,Germany,16725800,LM,LM,LM,LM,Guarantee,Hydro - Small
+10719,2019,Germany,223960000,H,H,H,H,Guarantee,Wind
+10732,2019,Canada,1270000,H,H,H,H,Loan,Wind
+10842,2019,Germany,16805500,UM,UM,UM,UM,Guarantee,Wind
+10844,2019,Germany,16805500,UM,UM,UM,UM,Guarantee,Wind
+10950,2019,Canada,374807,H,H,H,H,Guarantee,Efficiency - Clean
+11060,2019,Canada,746000,H,H,H,H,Guarantee,Solar
+11100,2018,India,83110000,L,L,L,L,Loan,Solar
+11112,2019,Canada,749660,H,H,H,H,Guarantee,Wind and Solar
+11189,2019,Canada,3774910,H,H,H,H,Loan,Wind
+11213,2019,Canada,752940,H,H,H,H,Guarantee,Solar
+11228,2019,Canada,762740,H,H,H,H,Guarantee,Biomass
+11233,2019,Germany,17216000,L,L,L,L,Guarantee,Hydro - Large
+11234,2019,Germany,17216000,UM,UM,UM,UM,Guarantee,Wind
+11252,2019,Canada,755370,H,H,H,H,Guarantee,Renewables - Clean
+11266,2019,Canada,53940000,H,H,H,H,Loan,Wind
+11306,2019,Italy,3420970,L,L,L,L,Guarantee,Hydro - Large
+11323,2019,China,1000000000,LM,LM,LM,LM,Loan,Hydro - Large
+11335,2019,Italy,82970000,L,LM,LM,LM,Guarantee,Hydro - Large
+11337,2019,China,66000000,LM,LM,LM,LM,Loan,Hydro - Large
+11338,2019,Germany,57219200,UM,UM,H,H,Guarantee,Wind
+11356,2019,Korea,6400000,H,H,H,H,Equity,Wind
+11425,2018,Canada,741280,H,H,H,H,Guarantee,Efficiency - Clean
+11426,2018,Canada,741280,UM,UM,UM,UM,Guarantee,Renewables - Clean
+11523,2018,Canada,74940000,UM,UM,UM,UM,Loan,Hydro - Large
+11551,2018,Japan,945670000,H,H,H,H,Loan,Wind
+11699,2018,China,60000000,UM,UM,UM,UM,Loan,Solar
+11746,2018,Germany,148037000,LM,LM,L,L,Guarantee,Mixed or unclear - Clean
+11798,2018,Canada,770420,H,H,H,H,Guarantee,Biofuels
+11865,2018,Korea,36000000,UM,UM,LM,UM,Loan,Wind
+11897,2018,Japan,50000000,UM,UM,UM,UM,Loan,Renewables - Clean
+11924,2018,Canada,40000000,H,H,H,H,Loan,Wind
+11931,2018,China,1200000000,L,L,L,L,Loan,Hydro - Large
+11945,2018,Germany,120900000,UM,UM,UM,H,Guarantee,Wind
+11972,2018,Germany,105000000,LM,LM,LM,LM,Guarantee,Wind
+12022,2018,Canada,768240,H,H,H,H,Guarantee,Biomass
+12068,2018,Italy,5127930,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+12084,2018,Canada,759560,H,H,H,H,Guarantee,Biomass
+12186,2018,United States,40641,L,L,L,L,Guarantee,Biofuels
+12252,2018,Germany,760000000,H,H,H,H,Guarantee,Solar
+12286,2018,Canada,41990000,H,H,H,H,Loan,Wind
+12287,2018,Canada,11850000,H,H,H,H,Guarantee,Wind
+12291,2018,Canada,767880,H,H,H,H,Guarantee,Solar
+12316,2018,China,85800000,LM,LM,LM,LM,Loan,Hydro - Large
+12321,2018,Canada,773290,H,H,H,H,Guarantee,Biofuels
+12327,2018,Canada,771460,UM,UM,UM,UM,Guarantee,Wind
+12347,2018,Canada,768610,H,H,H,H,Guarantee,Solar
+12374,2018,Germany,30115000,UM,UM,UM,UM,Guarantee,Wind
+12405,2018,Canada,779300,H,H,H,H,Guarantee,Solar
+12413,2018,Italy,11939100,L,L,L,L,Guarantee,Hydro - Large
+12414,2018,Italy,7760100,L,L,L,L,Guarantee,Hydro - Large
+12476,2018,Canada,791510,H,H,H,H,Guarantee,Biomass
+12509,2018,Canada,3970010,H,H,H,H,Guarantee,Efficiency - Clean
+12510,2018,India,70000000,UM,UM,UM,UM,Loan,Wind
+12575,2018,United Kingdom,312134,H,H,H,H,Guarantee,Wind
+12576,2018,United Kingdom,293742,H,H,H,H,Guarantee,Wind
+12578,2018,United Kingdom,279129,H,H,H,H,Guarantee,Wind
+12590,2018,United Kingdom,119821,H,H,H,H,Guarantee,Wind
+12649,2017,Japan,188800000,LM,LM,LM,LM,Loan,Geothermal
+12652,2017,Japan,125870000,LM,LM,LM,LM,Guarantee,Geothermal
+12654,2017,Japan,31470000,LM,LM,LM,LM,Loan,Geothermal
+12775,2018,Canada,41660000,LM,LM,LM,LM,Loan,Solar
+12811,2018,Canada,811030,H,H,H,H,Guarantee,Biomass
+12823,2017,Japan,20000000,UM,UM,UM,LM,Guarantee,Solar
+12826,2018,Canada,803600,H,H,H,H,Guarantee,Biomass
+12858,2018,China,400000000,LM,LM,LM,LM,Loan,Hydro - Large
+12863,2018,China,148000000,LM,LM,LM,LM,Loan,Hydro - Small
+12877,2018,Turkey,11000000,LM,LM,LM,LM,Loan,Geothermal
+12921,2017,China,147900000,LM,LM,LM,LM,Loan,Hydro - Large
+12930,2017,Canada,782000,H,H,H,H,Guarantee,Solar
+12957,2017,Canada,38839800,H,H,H,H,Loan,Wind
+12979,2017,Germany,129000000,UM,UM,UM,UM,Guarantee,Wind
+13039,2017,Canada,3889840,UM,UM,UM,UM,Guarantee,Biomass
+13133,2017,Japan,192000000,LM,LM,LM,LM,Loan,Wind
+13134,2017,Japan,128000000,LM,LM,LM,LM,Guarantee,Wind
+13186,2017,Canada,781870,H,H,H,H,Guarantee,Biofuels
+13205,2017,China,332000000,UM,UM,UM,UM,Loan,Solar
+13265,2017,China,240000000,LM,LM,LM,LM,Loan,Hydro - Large
+13284,2017,Germany,91299900,H,H,H,H,Guarantee,Wind
+13388,2017,Canada,34600000,H,H,H,H,Loan,Wind
+13402,2017,Canada,3998510,H,H,H,H,Guarantee,Biomass
+13443,2017,Canada,80827000,LM,LM,LM,LM,Loan,Solar
+13493,2017,China,4923200000,LM,LM,LM,LM,Loan,Hydro - Large
+13502,2017,Italy,143871,L,L,L,L,Guarantee,Solar
+13585,2017,Canada,82510000,H,H,H,H,Loan,Wind
+13654,2017,Canada,40500000,UM,H,H,H,Loan,Wind
+13656,2017,Italy,2350300,H,H,H,H,Guarantee,Mixed or unclear - Clean
+13861,2017,Japan,47200000,UM,H,H,H,Guarantee,Solar
+13930,2017,Canada,71660000,H,H,H,H,Loan,Solar
+14024,2017,China,218705000,L,L,L,L,Loan,Wind
+14052,2017,Canada,42500000,H,H,H,H,Loan,Biofuels
+14106,2017,Canada,732090,LM,LM,L,L,Guarantee,Renewables - Clean
+14160,2017,Italy,4300000,UM,UM,UM,UM,Guarantee,Solar
+14208,2017,United Kingdom,1997860,H,H,H,H,Loan,Wave
+14211,2017,United Kingdom,992907,L,L,L,L,Guarantee,Solar
+14214,2017,United Kingdom,274348,H,H,H,H,Guarantee,Wind
+14220,2017,United Kingdom,92848,H,H,H,H,Guarantee,Wind
+14254,2016,Japan,4000000,UM,UM,UM,UM,Loan,Efficiency - Clean
+14263,2017,Canada,747080,UM,UM,UM,UM,Loan,Biomass
+14271,2017,Canada,1497980,H,H,H,H,Guarantee,Solar
+14287,2016,Japan,6100000,H,H,H,H,Loan,Biomass
+14349,2017,China,145000000,UM,UM,UM,UM,Guarantee,Solar
+14364,2017,Canada,762640,H,H,H,H,Guarantee,Solar
+14379,2017,China,315000000,LM,LM,LM,LM,Loan,Hydro - Large
+14382,2016,Japan,25000000,UM,UM,UM,UM,Loan,Efficiency - Clean
+14384,2016,United Kingdom,24267600,H,H,H,H,Guarantee,Wind
+14439,2016,India,56250000,L,L,L,L,Loan,Biomass
+14446,2016,Japan,132000000,LM,LM,LM,LM,Guarantee,Geothermal
+14453,2016,Japan,198000000,LM,LM,LM,LM,Loan,Geothermal
+14519,2017,China,367000000,LM,LM,LM,LM,Loan,Hydro - Large
+14524,2017,China,142000000,LM,LM,LM,LM,Loan,Hydro - Large
+14525,2017,China,136000000,L,LM,LM,LM,Loan,Solar
+14528,2017,Italy,96742600,L,LM,LM,LM,Guarantee,Hydro - Large
+14529,2017,China,90000000,LM,LM,LM,LM,Loan,Hydro - Large
+14539,2017,Italy,21031000,UM,UM,UM,UM,Guarantee,Geothermal
+14551,2017,Australia,359855,H,H,H,H,Loan,Mixed or unclear - Clean
+14558,2017,Australia,79168,H,H,H,H,Loan,Wind
+14559,2016,China,720430000,LM,LM,LM,LM,Loan,Hydro - Large
+14560,2016,China,720430000,LM,LM,LM,LM,Loan,Hydro - Large
+14635,2016,Korea,64000000,UM,UM,UM,UM,Loan,Wind
+14636,2016,Korea,58000000,UM,UM,UM,UM,Guarantee,Wind
+14868,2016,China,270000000,L,LM,L,L,Loan,Hydro - Large
+14870,2016,Germany,72250000,LM,LM,LM,LM,Guarantee,Solar
+14875,2016,Korea,141000000,LM,LM,LM,LM,Guarantee,Hydro - Large
+14889,2016,Germany,188484803,H,H,H,H,Guarantee,Wind
+14895,2016,Canada,746260,H,H,H,H,Guarantee,Solar
+14926,2016,Canada,759310,H,H,H,H,Guarantee,Wind
+14973,2016,Canada,29610000,H,H,H,H,Loan,Wind
+15048,2016,China,1000000000,LM,LM,LM,LM,Loan,Hydro - Large
+15099,2016,Korea,200000000,H,H,H,H,Guarantee,Biomass
+15130,2016,Germany,160300000,UM,H,H,H,Guarantee,Wind
+15173,2016,Japan,25000000,LM,LM,LM,LM,Loan,Renewables - Clean
+15424,2016,Canada,765590,H,H,H,H,Guarantee,Solar
+15516,2016,Germany,153654000,H,H,H,H,Guarantee,Wind
+15562,2016,Italy,382990000,L,L,L,L,Guarantee,Hydro - Large
+15586,2016,Canada,1539160,H,H,H,H,Guarantee,Solar
+15636,2016,Japan,14791100,LM,LM,UM,UM,Loan,Solar
+15669,2015,Japan,50000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+15670,2015,Japan,50000000,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+15720,2015,Japan,268497733,H,H,H,H,Loan,Wind
+15842,2016,Canada,68666200,UM,UM,UM,UM,Loan,Hydro - Large
+15854,2016,Canada,696800,H,H,H,H,Guarantee,Biofuels
+15891,2016,Italy,158138000,UM,UM,UM,UM,Guarantee,Solar
+16010,2015,Korea,180000000,UM,UM,UM,UM,Loan,Wind
+16054,2015,Japan,34000000,H,H,H,H,Guarantee,Geothermal
+16063,2015,Japan,34000000,H,H,H,H,Loan,Geothermal
+16150,2015,Japan,13540000,UM,UM,UM,UM,Guarantee,Solar
+16155,2015,Canada,74810000,H,H,H,H,Loan,Hydro - Large
+16161,2015,China,637500000,LM,L,LM,LM,Loan,Hydro - Large
+16166,2015,Canada,376098,H,H,H,H,Guarantee,Efficiency - Clean
+16177,2015,Japan,277140000,H,H,H,H,Loan,Wind and Solar
+16206,2015,Canada,64240000,H,H,H,H,Loan,Wind
+16210,2015,Canada,3750938,H,H,H,H,Loan,Solar
+16269,2015,Germany,16490765,UM,UM,UM,UM,Guarantee,Wind
+16283,2015,China,510000000,UM,UM,UM,H,Loan,Hydro - Large
+16374,2015,Germany,16758091,UM,UM,UM,UM,Guarantee,Wind
+16454,2015,Germany,197000000,UM,H,H,H,Guarantee,Wind
+16455,2015,Germany,16838797,UM,UM,UM,UM,Guarantee,Wind
+16492,2015,China,298000000,LM,LM,LM,LM,Guarantee,Hydro - Large
+16503,2015,Japan,8000000,UM,UM,UM,UM,Loan,Geothermal
+16504,2015,Japan,6000000,UM,UM,UM,UM,Guarantee,Geothermal
+16506,2015,China,70000000,UM,UM,UM,UM,Loan,Solar
+16509,2015,Germany,16408865,LM,LM,LM,LM,Guarantee,Solar
+16564,2015,Italy,297216076,L,LM,L,LM,Guarantee,Hydro - Large
+16584,2015,Germany,54110000,UM,UM,UM,UM,Guarantee,Wind
+16596,2015,China,576000000,LM,LM,LM,LM,Loan,Hydro - Large
+16629,2015,United States,6655774,UM,UM,UM,UM,Guarantee,Geothermal
+16647,2015,Canada,4054460,H,H,H,H,Guarantee,Mixed or unclear - Clean
+16668,2015,Canada,408898,H,H,H,H,Guarantee,Wind
+16759,2015,Korea,260500000,LM,UM,LM,LM,Loan,Hydro - Large
+16791,2015,Germany,16821990,UM,UM,UM,UM,Guarantee,Wind
+16792,2015,Germany,16821990,UM,UM,UM,UM,Guarantee,Wind
+16816,2015,Canada,821700,H,H,H,H,Guarantee,Solar
+16826,2015,Germany,97860000,UM,H,H,H,Guarantee,Wind
+16841,2015,Canada,400522,H,H,H,H,Guarantee,Solar
+16879,2015,Germany,53690698,H,H,H,H,Guarantee,Wind
+16892,2015,United Kingdom,1485213,H,H,H,H,Guarantee,Wind
+16912,2015,China,1435000000,L,L,L,L,Loan,Hydro - Large
+16914,2015,China,750000000,LM,LM,LM,LM,Loan,Solar
+16931,2014,Japan,125000000,?,?,?,?,Loan,Renewables - Clean
+16932,2014,Japan,112500000,?,?,?,?,Guarantee,Renewables - Clean
+16939,2014,Japan,75000000,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+16940,2014,Japan,75000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+16947,2014,Japan,75000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+16948,2014,Japan,75000000,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+16949,2015,Mexico,45500000,LM,LM,LM,LM,Loan,Solar
+16952,2015,Canada,399329,H,H,H,H,Guarantee,Efficiency - Clean
+16958,2015,Canada,95870000,H,H,H,H,Loan,Wind
+16972,2015,China,482500000,L,L,L,L,Loan,Hydro - Large
+17004,2015,Germany,16808041,UM,UM,UM,UM,Guarantee,Wind
+17005,2015,Germany,16808041,UM,UM,UM,UM,Guarantee,Wind
+17053,2015,Germany,89560000,UM,UM,UM,UM,Guarantee,Wind
+17070,2015,United States,56057,UM,UM,UM,UM,Loan,Wind
+17100,2014,Japan,52000000,UM,UM,UM,UM,Guarantee,Solar
+17101,2014,Japan,77000000,UM,UM,UM,UM,Loan,Solar
+17115,2015,China,250000000,UM,UM,UM,UM,Loan,Efficiency - Clean
+17128,2015,China,400000000,L,LM,L,L,Loan,Geothermal
+17130,2015,Korea,262000000,LM,LM,LM,LM,Loan,Hydro - Large
+17146,2015,China,60000000,UM,UM,UM,UM,Loan,Biomass
+17193,2014,Korea,88750000,LM,LM,LM,LM,Loan,Hydro - Large
+17194,2014,Korea,67000000,LM,LM,LM,LM,Loan,Hydro - Large
+17195,2014,Korea,66000000,LM,LM,LM,LM,Guarantee,Hydro - Large
+17196,2014,Korea,7150000,LM,LM,LM,LM,Equity,Hydro - Large
+17414,2015,United States,84914684,LM,LM,LM,LM,Guarantee,Wind
+17428,2014,Korea,141000000,LM,LM,LM,LM,Loan,Hydro - Large
+17526,2014,Japan,16670000,LM,LM,LM,LM,Loan,Geothermal
+17549,2014,China,202590000,H,H,H,H,Equity,Wind
+17550,2014,Japan,34500000,LM,LM,LM,LM,Loan,Hydro - Large
+17576,2014,Canada,53180000,H,H,H,H,Loan,Wind
+17577,2014,Japan,200000000,LM,LM,LM,LM,Loan,Hydro - Large
+17593,2014,Japan,289405251,H,H,H,H,Loan,Wind
+17600,2014,United States,52344072,UM,UM,UM,UM,Loan,Wind
+17601,2014,United States,12428611,UM,UM,UM,UM,Loan,Wind
+17633,2014,Japan,50000000,UM,UM,UM,UM,Guarantee,Mixed or unclear - Clean
+17634,2014,Japan,50000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+17694,2014,Canada,470079,H,H,H,H,Guarantee,Wind
+17707,2014,Canada,468560,H,H,H,H,Guarantee,Efficiency - Clean
+17741,2014,Japan,66000000,LM,LM,LM,LM,Loan,Hydro - Large
+17818,2014,Canada,922714,H,H,H,H,Guarantee,Biofuels
+17877,2014,Germany,479900000,H,H,H,H,Loan,Wind
+17881,2014,United States,64463859,UM,H,H,H,Loan,Wind
+17886,2014,Canada,171500700,H,H,H,H,Loan,Wind
+17946,2014,Japan,55400000,LM,LM,LM,LM,Guarantee,Hydro - Large
+17981,2014,Japan,16700000,UM,UM,UM,UM,Loan,Geothermal
+17991,2014,Japan,11100000,UM,UM,UM,UM,Guarantee,Geothermal
+18014,2013,Japan,181528137,H,H,H,H,Equity,Wind
+18018,2013,Japan,90000000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+18019,2014,Canada,22624434,UM,UM,UM,UM,Loan,Biomass
+18025,2013,Japan,492000000,LM,LM,LM,LM,Loan,Geothermal
+18029,2013,Japan,45000000,LM,LM,LM,LM,Loan,Mixed or unclear - Clean
+18032,2013,Japan,150000000,UM,UM,UM,UM,Loan,Mixed or unclear - Clean
+18130,2014,Canada,455485,H,H,H,H,Guarantee,Solar
+18284,2014,Canada,470841,UM,UM,UM,UM,Guarantee,Hydro - Large
+18295,2013,United Kingdom,239686,H,H,H,H,Guarantee,Solar
+18303,2013,United Kingdom,106756,H,H,H,H,Guarantee,Biomass
+18507,2014,United States,2336248,UM,UM,UM,UM,Loan,Wind
+18514,2014,United States,1368263,LM,LM,LM,LM,Loan,Wind
+18551,2013,China,975000000,LM,LM,LM,LM,Loan,Hydro - Large
+18635,2013,United States,58811127,UM,UM,UM,UM,Loan,Wind
+18664,2013,Japan,30000000,UM,UM,UM,UM,Loan,Renewables - Clean
+18707,2013,United States,22576730,UM,UM,UM,UM,Loan,Solar
+18708,2013,United States,10989429,H,H,H,H,Loan,Solar
+18728,2013,Italy,65000000,UM,UM,UM,UM,Guarantee,Hydro - Large
+18730,2013,Canada,483232,UM,UM,UM,UM,Guarantee,Hydro - Large
+18761,2013,Germany,244480000,H,H,H,H,Guarantee,Wind
+18783,2013,Italy,391798354,UM,UM,UM,UM,Guarantee,Hydro - Large
+18786,2013,Japan,20000000,UM,UM,UM,UM,Equity,Mixed or unclear - Clean
+18889,2013,China,293300000,L,L,L,L,Loan,Wind
+18905,2013,Japan,25000000,UM,UM,UM,UM,Loan,Renewables - Clean
+18913,2013,Japan,30000000,UM,UM,UM,UM,Loan,Renewables - Clean
+18922,2013,Japan,45000000,LM,LM,LM,LM,Loan,Renewables - Clean
+18996,2013,United States,8968850,LM,LM,LM,LM,Loan,Solar
+19031,2013,Canada,990001,H,H,H,H,Guarantee,Efficiency - Clean
+19040,2013,United States,9563113,UM,H,UM,UM,Guarantee,Solar
+19041,2013,United States,8275433,UM,H,UM,UM,Guarantee,Solar
+19090,2013,United States,1514316,LM,LM,LM,LM,Loan,Solar
+19091,2013,United States,514543,LM,LM,LM,LM,Loan,Solar
+19125,2013,China,315000000,LM,L,LM,LM,Loan,Hydro - Large
+19141,2013,United States,28265412,LM,LM,LM,LM,Loan,Wind
+19263,2013,Australia,615360,H,H,H,H,Guarantee,Efficiency - Clean
+19276,2013,United States,775210,UM,UM,UM,UM,Guarantee,Solar
+19279,2013,United States,72651214,UM,H,UM,UM,Loan,Wind
+19310,2013,United States,4425373,H,H,H,H,Guarantee,Wind
+19368,2024,Australia,143842998,H,H,H,H,Loan,Wind
+19375,2023,Japan,2300000,LM,LM,LM,LM,Loan,Biomass
+19378,2025,Australia,1365435,H,H,H,H,Bond,Wave
+19382,2025,Australia,395778,H,H,H,H,Bond,Wave
+19394,2025,Korea,225000000,H,H,H,H,Loan,Solar
+19396,2025,Korea,150000000,H,H,H,H,Loan,Solar
+19397,2025,Korea,91000000,H,H,H,H,Equity,Solar
+19398,2025,Korea,150000000,H,H,H,H,Guarantee,Wind
