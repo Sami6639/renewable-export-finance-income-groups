@@ -1,5 +1,5 @@
-# Renewable energy export credit and recipient income
-## Final manuscript replication materials
+# The Shift in Renewable Energy Export Credit Toward High-Income Economies: The Role of Provider Portfolios
+## Replication materials
 
 From this directory run the commands below. Python dependencies are listed in [the parent requirements file](../requirements.txt). The frozen analytical ledger and row IDs correspond to the Oil Change International (OCI) fiscal 2013–2025 workbook. No licensed LSEG transaction data are distributed.
 
@@ -9,6 +9,7 @@ python ../reproduce.py
 python ../window_wind.py
 python reproduce.py
 python exhibit.py
+python audit_selection.py
 ```
 
 Tables 1–5 are in tables/table1.csv through tables/table5.csv. Figures 1–3 are in figures/ as SVGs; the script also renders PNGs. Numbers in the document are rounded. The full scenario grid (4,608 rows) is generated locally. Its pair codes are 0 = early to middle, 1 = middle to late and 2 = early to late. The input years, four income rules, scope definitions and record decisions are explicit in the script and CSVs. The 1,152 full-provider comparisons under 96 transaction scenarios and four classifications reproduce the archived changes, mix and within-provider contributions within 0.000001 percentage point.
